@@ -1,0 +1,3 @@
+打包 pyinstaller --noconsole --onefile --add-data "icon.png;." --name="延迟退休年龄计算器" --icon="icon.ico" retirement_calc.py
+
+运行 python retirement_calc.py
